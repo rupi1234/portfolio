@@ -1,0 +1,124 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: "Poppins", sans-serif;
+}
+
+body {
+  background-color: #f4f6f9;
+  color: #333;
+  line-height: 1.6;
+}
+
+header {
+  background: url("images/background.jpg") no-repeat center center/cover;
+  height: 50vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: white;
+  text-align: center;
+  position: relative;
+}
+header .overlay {
+  background: rgba(0,0,0,0.5);
+  padding: 20px;
+  border-radius: 15px;
+}
+header h1 {
+  font-size: 2.5rem;
+}
+header p {
+  font-size: 1.2rem;
+}
+
+section {
+  padding: 50px 20px;
+  max-width: 900px;
+  margin: auto;
+}
+
+h2 {
+  margin-bottom: 20px;
+  color: #4a148c;
+  border-bottom: 2px solid #ddd;
+  display: inline-block;
+  padding-bottom: 5px;
+}
+
+
+.about {
+  text-align: center;
+}
+.profile {
+  width: 180px;
+  height: 180px;
+  border-radius: 50%;
+  margin-bottom: 20px;
+  border: 4px solid #4a148c;
+}
+
+
+.hobbies ul {
+  list-style: disc;   
+  display: block;     
+  padding-left: 20px; 
+}
+.hobbies li {
+  background: none;   
+  padding: 5px 0;
+  border-radius: 0;
+  font-weight: normal;
+}
+
+
+.projects ul {
+  list-style: none;
+  display: flex;
+  gap: 20px;
+  justify-content: center;
+  margin-bottom: 20px;
+}
+.projects a {
+  text-decoration: none;
+  color: #fff;
+  background: #7b1fa2;
+  padding: 10px 15px;
+  border-radius: 8px;
+  transition: 0.3s;
+}
+.projects a:hover {
+  background: #4a148c;
+}
+.project-details {
+  background: #f3e5f5;
+  margin: 15px 0;
+  padding: 15px;
+  border-left: 5px solid #7b1fa2;
+  border-radius: 10px;
+}
+
+
+.contact a {
+  color: #7b1fa2;
+  text-decoration: none;
+}
+.contact a:hover {
+  text-decoration: underline;
+}
+
+
+.resume iframe {
+  border: 2px solid #ccc;
+  border-radius: 10px;
+  margin-top: 20px;
+}
+
+footer {
+  text-align: center;
+  background: #4a148c;
+  color: white;
+  padding: 15px;
+  margin-top: 40px;
+}
